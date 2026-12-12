@@ -12,7 +12,8 @@ flowchart LR
 ```
 
 ## On-Chain Entity Clustering Report
-![On-Chain Wallet Clusters](onchain_wallet_clusters.png)
+<img width="530" height="208" alt="image" src="https://github.com/user-attachments/assets/a28dd9c2-cb3f-4d66-bb99-17b12d12b71e" />
+
 
 ## Project Structure
 * `src/onchain_clustering.py` — Simulates 2,400 EVM wallet behavioral profiles across distinct on-chain archetypes, applies log-transformation and standardization, fits K-Means clustering with automated semantic centroid labeling, projects clusters onto Principal Components, and exports `onchain_wallet_clusters.png`.
@@ -30,4 +31,4 @@ cd onchain-whale-wallet-clustering
 pip install -r requirements.txt
 python src/onchain_clustering.py
 ```
-<img width="530" height="208" alt="image" src="https://github.com/user-attachments/assets/a28dd9c2-cb3f-4d66-bb99-17b12d12b71e" />
+
